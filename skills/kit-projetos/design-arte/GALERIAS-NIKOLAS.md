@@ -128,3 +128,16 @@ pesado que trava no aparelho do cliente sai.
 - Pago que não vale agora: HorizonX, Pro de Bencho/BoardUI/Affect UI,
   60fps PRO/MCP — só com cliente pagando e licença conferida na hora.
 - SaaSpo: estrutura de página de planos, fugindo do estilo SaaS genérico.
+
+Regra do usuário (19/12/2026): site de cliente tem que funcionar no celular
+E no modo computador/desktop sem quebrar. Testar os dois antes de entregar.
+
+## Reel @o.yagorocha — 10 efeitos que a IA só faz se pedir (21/12/2026)
+Visíveis na capa: 1. Partículas; 2. Planta revelada (blueprint que revela a
+foto real por onde o dedo passa). Os outros 8 não vieram na consulta.
+Lição nossa: efeito assinatura tem que ser pedido pelo nome no prompt, um
+por site, leve no celular. Nossa lista para pedir pelo nome: partículas
+leves reagindo ao dedo, revelação por máscara, palavra gigante atrás do
+produto, fundo mudando por item, foto respirando, press físico, texto
+entrando pela máscara, relógio do visitante, nome gigante no rodapé e
+galeria arrastável foto a foto.
